@@ -1,0 +1,181 @@
+.parent{
+    height:auto;
+    width:450px;
+    background-color:lightblue;
+    padding:40px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    gap: 50PX;
+    border-radius: 50%;
+    box-shadow: 0px 0px 10px 5px rgb(25, 30, 25);
+}
+.child{
+    height:auto;
+    width: 100px;;
+    border:1px solid black;
+    padding:10px;
+    border-radius: 50%;
+    background-color:rgb(25, 30, 25);
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    box-shadow: 0px 0px 10px 5px rgb(25, 30, 25);
+
+}
+.child1{
+    height:auto;
+    width: 100px;;
+    border:1px solid black;
+    padding:10px;
+    border-radius: 50%;
+    background-color:rgb(204, 247, 106);
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    box-shadow: 0px 0px 10px 5px rgb(25, 30, 25);
+
+}
+.child2{
+    height:auto;
+    width: 100px;;
+    border:1px solid black;
+    padding:10px;
+    border-radius: 50%;
+    background-color:rgb(110, 224, 110);
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    box-shadow: 0px 0px 10px 5px rgb(110, 223, 110);
+}
+.child3{
+    height:auto;
+    width: 100px;;
+    border:1px solid black;
+    padding:10px;
+    border-radius: 50%;
+    background-color:rgb(80, 28, 75);
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    box-shadow: 0px 0px 10px 5px rgb(83, 23, 92);
+}
+.child4{
+    height:auto;
+    width: 100px;;
+    border:1px solid black;
+    padding:10px;
+    border-radius: 50%;
+    background-color:rgb(121, 40, 191);
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    box-shadow: 0px 0px 10px 5px rgb(114, 30, 203);
+}
+.grandchild{
+    height:10px;
+    width:10px;
+    margin:5px;
+    padding:5px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:2px solid black;
+    background-color:rgb(212, 3, 3);
+}
+.grandchild1{
+    height:10px;
+    width:10px;
+    margin:5px;
+    padding:5px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:2px solid black;
+    background-color:rgb(212, 3, 3);
+}
+.grandchild1{
+    height:10px;
+    width:10px;
+    margin:5px;
+    padding:5px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:2px solid black;
+    background-color:rgb(53, 123, 67);
+}
+.grandchild2{
+    height:10px;
+    width:10px;
+    margin:5px;
+    padding:5px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:2px solid black;
+    background-color:rgb(3, 125, 212);
+}
+.grandchild3{
+    height:10px;
+    width:10px;
+    margin:5px;
+    padding:5px;
+    display: flex;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    border:2px solid black;
+    background-color:rgb(165, 228, 27);
+}
+.grandchild4{
+    height:10px;
+    width:10px;
+    margin:5px;
+    padding:5px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:2px solid black;
+    background-color:rgb(212, 3, 3);
+}
+.great-grandchild{
+    height:3px;
+    width:3px;
+    border:2px solid rgb(35, 29, 33);
+    border-radius:50%;
+    background-color:rgb(185, 168, 248);
+}
+.great-grandchild1{
+    height:3px;
+    width:3px;
+    border:2px solid rgb(35, 29, 33);
+    border-radius:50%;
+    background-color:rgb(248, 168, 220);
+}
+.great-grandchild2{
+    height:3px;
+    width:3px;
+    border:2px solid rgb(35, 29, 33);
+    border-radius:50%;
+    background-color:rgb(250, 65, 65);
+}
+.great-grandchild3{
+    height:3px;
+    width:3px;
+    border:2px solid rgb(35, 29, 33);
+    border-radius:50%;
+    background-color:rgb(121, 126, 255);
+}
+.great-grandchild4{
+    height:3px;
+    width:3px;
+    border:2px solid rgb(35, 29, 33);
+    border-radius:50%;
+    background-color:rgb(213, 227, 86);
+}
